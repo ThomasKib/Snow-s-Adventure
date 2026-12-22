@@ -2,18 +2,23 @@ import { Game, Scale } from 'phaser';
 
 import * as scenes from './scenes';
 
+const developmentScenes = import.meta.env.DEV
+  ? [(await import('./scenes/LevelEditor')).LevelEditor]
+  : [];
+
 /**
  * https://rexrainbow.github.io/phaser3-rex-notes/docs/site/game/
  */
 new Game({
   width: 1200, // 1024
   height: 600, // 768
-  title: 'Phaser Platformer',
+  title: "Snow's Mission",
   url: import.meta.env.VITE_APP_HOMEPAGE,
   version: import.meta.env.VITE_APP_VERSION,
   scene: [
     scenes.Boot,
     ...Object.values(scenes).filter((scene) => scene !== scenes.Boot),
+    ...developmentScenes,
   ],
   physics: {
     default: 'arcade',

@@ -175,6 +175,32 @@
           "width": 0,
           "x": 160,
           "y": 192
+        },
+        {
+          "height": 0,
+          "id": 7,
+          "name": "Mouse Enemy",
+          "opacity": 1,
+          "point": true,
+          "rotation": 0,
+          "type": "",
+          "visible": true,
+          "width": 0,
+          "x": 720,
+          "y": 192
+        },
+        {
+          "height": 0,
+          "id": 8,
+          "name": "Fly Enemy",
+          "opacity": 1,
+          "point": true,
+          "rotation": 0,
+          "type": "",
+          "visible": true,
+          "width": 0,
+          "x": 560,
+          "y": 128
         }
       ],
       "opacity": 1,
@@ -185,7 +211,7 @@
     }
   ],
   "nextlayerid": 5,
-  "nextobjectid": 7,
+  "nextobjectid": 9,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",

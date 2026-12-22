@@ -4,20 +4,20 @@
 
 # Phaser Platformer
 
-[![release](https://img.shields.io/github/v/release/remarkablegames/phaser-platformer)](https://github.com/remarkablegames/phaser-platformer/releases)
-[![build](https://github.com/remarkablegames/phaser-platformer/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablegames/phaser-platformer/actions/workflows/build.yml)
+[![release](https://img.shields.io/github/v/release/remarkablegames/antonAdventure)](https://github.com/remarkablegames/antonAdventure/releases)
+[![build](https://github.com/remarkablegames/antonAdventure/actions/workflows/build.yml/badge.svg)](https://github.com/remarkablegames/antonAdventure/actions/workflows/build.yml)
 
-<kbd>phaser-platformer</kbd> is a template for making [Phaser](https://phaser.io/) platformer games. The template is inspired by [`phaser-3-tilemap-blog-posts`](https://github.com/mikewesthad/phaser-3-tilemap-blog-posts/tree/master/examples/post-2) (read the [Medium story](https://itnext.io/3d68e73d494a)).
+<kbd>antonAdventure</kbd> is a template for making [Phaser](https://phaser.io/) platformer games. The template is inspired by [`phaser-3-tilemap-blog-posts`](https://github.com/mikewesthad/phaser-3-tilemap-blog-posts/tree/master/examples/post-2) (read the [Medium story](https://itnext.io/3d68e73d494a)).
 
 Play in your browser:
 
-- [remarkablegames](https://remarkablegames.org/phaser-platformer/)
+- [remarkablegames](https://remarkablegames.org/antonAdventure/)
 
 Or download for desktop:
 
-- [Windows](https://github.com/remarkablegames/phaser-platformer/releases/latest/download/windows.zip)
-- [macOS](https://github.com/remarkablegames/phaser-platformer/releases/latest/download/macos.zip)
-- [Linux](https://github.com/remarkablegames/phaser-platformer/releases/latest/download/linux.zip)
+- [Windows](https://github.com/remarkablegames/antonAdventure/releases/latest/download/windows.zip)
+- [macOS](https://github.com/remarkablegames/antonAdventure/releases/latest/download/macos.zip)
+- [Linux](https://github.com/remarkablegames/antonAdventure/releases/latest/download/linux.zip)
 
 ## Prerequisites
 
@@ -32,8 +32,8 @@ brew install nvm
 Clone the repository:
 
 ```sh
-git clone https://github.com/remarkablegames/phaser-platformer.git
-cd phaser-platformer
+git clone https://github.com/remarkablegames/antonAdventure.git
+cd antonAdventure
 ```
 
 Install the dependencies:
@@ -45,7 +45,7 @@ npm install
 Rename the game:
 
 ```sh
-git grep -l phaser-platformer | xargs sed -i '' -e 's/phaser-platformer/my-game/g'
+git grep -l antonAdventure | xargs sed -i '' -e 's/antonAdventure/my-game/g'
 ```
 
 ```sh

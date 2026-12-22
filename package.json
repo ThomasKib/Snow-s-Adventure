@@ -1,11 +1,11 @@
 {
-  "name": "phaser-platformer",
+  "name": "antonAdventure",
   "private": true,
   "version": "1.0.0-alpha",
   "scripts": {
     "build": "npm run clean && vite build",
     "bundle": "bash scripts/bundle.sh",
-    "clean": "rm -rf dist",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
     "lint": "eslint .",
     "lint:fix": "npm run lint -- --fix",
     "lint:tsc": "tsc --project tsconfig.app.json",
@@ -13,7 +13,7 @@
     "preview": "vite preview",
     "start": "vite --open"
   },
-  "homepage": "https://remarkablegames.org/phaser-platformer/",
+  "homepage": "https://remarkablegames.org/antonAdventure/",
   "dependencies": {
     "phaser": "4.2.1",
     "phaser-jsx": "1.0.3"

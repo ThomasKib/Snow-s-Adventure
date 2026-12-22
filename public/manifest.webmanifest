@@ -1,7 +1,7 @@
 {
-  "name": "Phaser Platformer",
-  "short_name": "Phaser Platformer",
-  "description": "Phaser Platformer",
+  "name": "Snow's Mission",
+  "short_name": "Snow's Mission",
+  "description": "Snow's Mission",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#000000",
@@ -9,9 +9,9 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml"
+      "src": "katzeicon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
     },
     {
       "src": "logo192.png",

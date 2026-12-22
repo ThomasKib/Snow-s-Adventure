@@ -1,4 +1,7 @@
 export const IMAGE = {
+  ANTON: 'ANTON',
+  CAGE: 'CAGE',
+  MAMA: 'MAMA',
   SPIKE: 'SPIKE',
   TILES: 'TILES',
 } as const;
@@ -6,10 +9,19 @@ export const IMAGE = {
 export const SCENE = {
   BOOT: 'BOOT',
   GAME: 'GAME',
+  LEVEL_EDITOR: 'LEVEL_EDITOR',
+  START_SCREEN: 'START_SCREEN',
 } as const;
 
 export const SPRITESHEET = {
+  CAGE_RESCUE: 'CAGE_RESCUE',
+  FLY_ENEMY: 'FLY_ENEMY',
+  MOUSE_ENEMY: 'MOUSE_ENEMY',
   PLAYER: 'PLAYER',
+  PLAYER_BLACK_CAT: 'PLAYER_BLACK_CAT',
+  PLAYER_GRAY_CAT: 'PLAYER_GRAY_CAT',
+  PLAYER_MAMA: 'PLAYER_MAMA',
+  SPIDER_ENEMY: 'SPIDER_ENEMY',
 } as const;
 
 export const TILEMAP = {
