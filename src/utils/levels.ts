@@ -213,6 +213,10 @@ function writeSharedLevelData(): void {
     activeLevelName: activeLevelNameCache,
   };
 
+  if (!import.meta.env.DEV) {
+    return;
+  }
+
   void fetch('/api/levels', {
     method: 'PUT',
     headers: { 'Content-Type': 'application/json' },
@@ -264,21 +268,34 @@ export async function initializeLevels(): Promise<void> {
     }
   }
 
-  try {
-    const response = await fetch('/api/levels', {
-      cache: 'no-store',
-    });
+  if (import.meta.env.DEV) {
+    try {
+      const response = await fetch('/api/levels', {
+        cache: 'no-store',
+      });
 
-    if (response.ok) {
-      applySharedLevelData(await response.json());
-    } else if (levelCache.length > 0) {
-      writeSharedLevelData();
+      if (response.ok) {
+        applySharedLevelData(await response.json());
+      } else if (levelCache.length > 0) {
+        writeSharedLevelData();
+      }
+    } catch {
+      // Keep the browser's local cache until the shared server is reachable.
     }
-  } catch {
-    // Keep the browser's local cache until the shared server is reachable.
+  } else {
+    try {
+      const response = await fetch(`${import.meta.env.BASE_URL}saved-levels.json`, {
+        cache: 'no-store',
+      });
+      if (response.ok) {
+        applySharedLevelData(await response.json());
+      }
+    } catch {
+      // Keep the browser's local cache when the static level file is unavailable.
+    }
   }
 
-  if (!synchronizationStarted) {
+  if (import.meta.env.DEV && !synchronizationStarted) {
     synchronizationStarted = true;
     window.setInterval(() => {
       void fetch('/api/levels', { cache: 'no-store' })
